@@ -1,0 +1,21 @@
+# Build outputs
+x64/
+x86/
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.VC.opendb
+*.suo
+
+# User files
+*.user
+*.userosscache
+*.sln.docstates
